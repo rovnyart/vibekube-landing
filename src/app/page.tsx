@@ -7,6 +7,7 @@ import {
   Check,
   Code2,
   Gauge,
+  GitFork,
   Layers3,
   LockKeyhole,
   RadioTower,
@@ -91,6 +92,10 @@ export default function Home() {
         <div className="nav-links">
           <a href="#native">Native</a>
           <a href="#screenshots">Screenshots</a>
+          <a className="nav-github" href="https://github.com/rovnyart/vibekube" target="_blank" rel="noreferrer">
+            <GitFork className="size-4" />
+            GitHub
+          </a>
           <a className="nav-download" href="#download">Download</a>
         </div>
       </nav>
@@ -220,6 +225,34 @@ export default function Home() {
 
       <ScreenshotCarousel />
 
+      <section className="section-shell open-source-band">
+        <div className="section-heading">
+          <p className="eyebrow">Open source</p>
+          <h2>Built in public, hackable by design.</h2>
+          <p>
+            Vibekube is open source, from the native SwiftUI interface to the
+            Kubernetes client internals. Read the code, follow the roadmap, fork it,
+            or leave a star if the project clicks with your workflow.
+          </p>
+        </div>
+        <a
+          className="repo-card"
+          href="https://github.com/rovnyart/vibekube"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Open rovnyart/vibekube on GitHub"
+        >
+          <div className="repo-card-icon">
+            <GitFork className="size-7" />
+          </div>
+          <div>
+            <span>github.com/rovnyart</span>
+            <strong>vibekube</strong>
+            <em>Star, fork, inspect, contribute</em>
+          </div>
+        </a>
+      </section>
+
       <section className="section-shell ai-band">
         <div>
           <p className="eyebrow">AI without mystery meat</p>
@@ -266,6 +299,10 @@ export default function Home() {
           <Activity className="size-4" />
           Watch-driven resource freshness.
         </div>
+        <a href="https://github.com/rovnyart/vibekube" target="_blank" rel="noreferrer">
+          <GitFork className="size-4" />
+          Open source on GitHub.
+        </a>
       </footer>
     </main>
   );
