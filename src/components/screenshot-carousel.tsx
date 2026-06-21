@@ -7,22 +7,28 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const slides = [
   {
-    title: "Cluster cockpit",
-    eyebrow: "Dashboard",
-    detail: "Health, inventory, namespace scope, cluster snapshot, and pod health in one native view.",
-    src: "/screenshots/vibekube-dashboard.png",
-  },
-  {
-    title: "Resource tables",
+    title: "Live resource cockpit",
     eyebrow: "Browse",
-    detail: "Native resource navigation with fast, scannable Kubernetes tables and detail access.",
-    src: "/screenshots/vibekube-logs.png",
+    detail: "Fast native tables, namespace scoping, live watch status, and unhealthy resources that stand out immediately.",
+    src: "/screenshots/vibekube-resources.png",
+    width: 2784,
+    height: 2064,
   },
   {
     title: "Logs that keep up",
     eyebrow: "Debug",
-    detail: "Live follow, search, grep, JSONL formatting, timestamps, and previous-container logs.",
-    src: "/screenshots/vibekube-resources.png",
+    detail: "Pod logs with timestamps, search, grep-ready filtering, JSONL-friendly output, save, copy, and download controls.",
+    src: "/screenshots/vibekube-logs.png",
+    width: 2784,
+    height: 2064,
+  },
+  {
+    title: "AI with visible context",
+    eyebrow: "AI",
+    detail: "Resource-scoped AI shows the exact redacted context it can use, including related status, environment, and selected log snippets.",
+    src: "/screenshots/vibekube-ai.png",
+    width: 2664,
+    height: 1864,
   },
 ];
 
@@ -66,8 +72,8 @@ export function ScreenshotCarousel() {
             className="screenshot-image"
             src={active.src}
             alt={`${active.title} screenshot in Vibekube`}
-            width={3216}
-            height={1946}
+            width={active.width}
+            height={active.height}
             priority={activeIndex === 0}
             sizes="(max-width: 700px) calc(100vw - 24px), 980px"
           />

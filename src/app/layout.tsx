@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Vibekube - Native Kubernetes for macOS",
   description:
-    "A blazing fast, AI-ready, native macOS Kubernetes cockpit built with SwiftUI.",
+    "A blazing fast, AI-powered, native macOS Kubernetes cockpit built with SwiftUI.",
   icons: {
     icon: "/vibekube-icon.png",
     apple: "/vibekube-icon.png",

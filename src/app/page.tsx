@@ -5,7 +5,6 @@ import {
   Bot,
   BrainCircuit,
   Check,
-  Code2,
   Gauge,
   GitFork,
   Layers3,
@@ -32,13 +31,13 @@ const featureCards = [
   },
   {
     icon: BrainCircuit,
-    title: "AI-powered",
-    text: "Built for explain, summarize, and suggested operations with context visible before anything touches your cluster.",
+    title: "Cluster-aware AI",
+    text: "Ask about a selected resource with redacted context, related pod health, events, environment, and log snippets visible before provider calls.",
   },
   {
-    icon: Code2,
-    title: "Vibe-coded end to end",
-    text: "Every line has been shaped in a fast human-plus-AI loop, from Kubernetes client internals to the release script.",
+    icon: ShieldCheck,
+    title: "Safe operations",
+    text: "Scale, restart, delete, and apply YAML through dry-run previews, diffs, typed confirmations, and local action history.",
   },
 ];
 
@@ -46,15 +45,16 @@ const workflow = [
   "Discover kubeconfig contexts",
   "Connect through exec auth",
   "Browse live resources",
-  "Open YAML, events, env, and logs",
-  "Export diagnostics safely",
+  "Inspect YAML, events, env, and logs",
+  "Preview safe actions before applying",
+  "Ask AI with visible redacted context",
 ];
 
 const stats = [
-  ["0.1.x", "current milestone"],
+  ["0.6.0", "current release"],
   ["SwiftUI", "native interface"],
-  ["DMG", "signed release path"],
-  ["AI", "copilot layer"],
+  ["DMG", "signed download"],
+  ["AI", "optional provider"],
 ];
 
 const pillars = [
@@ -71,7 +71,7 @@ const pillars = [
   {
     icon: ShieldCheck,
     title: "Safe by default",
-    text: "Read-only workflows come first. Secrets stay masked, diagnostics are redacted, and future mutations are designed around clear confirmation.",
+    text: "Secrets stay masked, diagnostics are redacted, AI context is visible before it leaves the machine, and mutations require previews and confirmation.",
   },
 ];
 
@@ -108,7 +108,7 @@ export default function Home() {
           </div>
           <h1>Vibekube</h1>
           <p className="hero-subtitle">
-            A fast, AI-ready Kubernetes cockpit for people who live on macOS and want
+            A fast, AI-powered Kubernetes cockpit for people who live on macOS and want
             their cluster tools to feel like the rest of the system.
           </p>
 
@@ -256,17 +256,18 @@ export default function Home() {
       <section className="section-shell ai-band">
         <div>
           <p className="eyebrow">AI without mystery meat</p>
-          <h2>Copilot energy, operator control.</h2>
+          <h2>Ask about the thing you are already looking at.</h2>
           <p>
-            Vibekube is being shaped for AI explanations, summaries, and prepared
-            actions that stay visible and reviewable. The app should help you think
-            faster, not hide what it is doing.
+            Vibekube AI starts from the selected resource, gathers read-only evidence
+            such as events, related Pods, environment, and bounded log snippets, then
+            shows what context is being used. Suggestions stay copy-only unless you
+            choose to preview and apply normal Vibekube actions yourself.
           </p>
         </div>
         <div className="ai-card">
           <Bot className="size-7" />
-          <span>Explain this CrashLoopBackOff</span>
-          <strong>Reads context, logs, events, and manifests before suggesting the next move.</strong>
+          <span>Analyze this Pod</span>
+          <strong>Reads redacted context, selected logs, conditions, related resources, and events before answering.</strong>
         </div>
       </section>
 
